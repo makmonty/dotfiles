@@ -1,2 +1,1 @@
-timeout 600 'hyprlock'
-#timeout 610 'hyprctl dispatch dpms off' resume 'hyprctl dispatch dpms on'
+timeout 600 'mmsg dispatch sleep_monitor' resume 'mmsg dispatch wakeup_monitor'
